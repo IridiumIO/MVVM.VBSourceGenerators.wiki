@@ -1,5 +1,3 @@
-## \<ObservableProperty\> Attribute
-
 Used to generate a `Property` for the given private field that makes use of the MVVM Toolkit's `ObservableObject` `PropertyChanged` notifications. 
 
 This generated property will include several supporting `Partial` methods that can be implemented if chosen. If you do not use these methods, the compiler will strip them out avoiding any runtime overhead.
